@@ -33,32 +33,32 @@
   <g id="spinner">
     
     <circle cx="116.0" cy="132.0" r="74" fill="none" stroke="#ED8B00" stroke-width="28"
-            stroke-dasharray="110.90 354.05"
+            stroke-dasharray="110.86 354.09"
             stroke-dashoffset="-0.00"
             class="segment" style="animation-delay:0.0s" />
     <circle cx="116.0" cy="132.0" r="74" fill="none" stroke="#F7DF1E" stroke-width="28"
-            stroke-dasharray="109.41 355.55"
-            stroke-dashoffset="-110.90"
+            stroke-dasharray="109.37 355.59"
+            stroke-dashoffset="-110.86"
             class="segment" style="animation-delay:0.12s" />
     <circle cx="116.0" cy="132.0" r="74" fill="none" stroke="#3178C6" stroke-width="28"
-            stroke-dasharray="95.33 369.62"
-            stroke-dashoffset="-220.31"
+            stroke-dasharray="95.35 369.61"
+            stroke-dashoffset="-220.23"
             class="segment" style="animation-delay:0.24s" />
     <circle cx="116.0" cy="132.0" r="74" fill="none" stroke="#1572B6" stroke-width="28"
-            stroke-dasharray="81.12 383.83"
-            stroke-dashoffset="-315.64"
+            stroke-dasharray="81.20 383.75"
+            stroke-dashoffset="-315.58"
             class="segment" style="animation-delay:0.36s" />
     <circle cx="116.0" cy="132.0" r="74" fill="none" stroke="#777BB4" stroke-width="28"
-            stroke-dasharray="28.31 436.64"
-            stroke-dashoffset="-396.76"
+            stroke-dasharray="28.30 436.65"
+            stroke-dashoffset="-396.79"
             class="segment" style="animation-delay:0.48s" />
     <circle cx="116.0" cy="132.0" r="74" fill="none" stroke="#3776AB" stroke-width="28"
-            stroke-dasharray="18.09 446.86"
-            stroke-dashoffset="-425.07"
+            stroke-dasharray="18.09 446.87"
+            stroke-dashoffset="-425.09"
             class="segment" style="animation-delay:0.6s" />
     <circle cx="116.0" cy="132.0" r="74" fill="none" stroke="#E34F26" stroke-width="28"
-            stroke-dasharray="11.95 453.01"
-            stroke-dashoffset="-443.17"
+            stroke-dasharray="11.94 453.01"
+            stroke-dashoffset="-443.18"
             class="segment" style="animation-delay:0.72s" />
     <circle cx="116.0" cy="132.0" r="74" fill="none" stroke="#878787" stroke-width="28"
             stroke-dasharray="9.84 455.12"
@@ -71,7 +71,7 @@
   <g class="legend-row" style="animation-delay:0.3s">
     <circle cx="249.0" cy="37.0" r="5" fill="#ED8B00" />
     <text x="262.0" y="41.0" font-family="Courier New, monospace" font-size="13" fill="#f8f8f2">Java</text>
-    <text x="474.0" y="41.0" text-anchor="end" font-family="Courier New, monospace" font-size="12" fill="#6272a4">23.9%</text>
+    <text x="474.0" y="41.0" text-anchor="end" font-family="Courier New, monospace" font-size="12" fill="#6272a4">23.8%</text>
   </g>
   <g class="legend-row" style="animation-delay:0.4s">
     <circle cx="249.0" cy="63.0" r="5" fill="#F7DF1E" />
@@ -86,7 +86,7 @@
   <g class="legend-row" style="animation-delay:0.6s">
     <circle cx="249.0" cy="115.0" r="5" fill="#1572B6" />
     <text x="262.0" y="119.0" font-family="Courier New, monospace" font-size="13" fill="#f8f8f2">CSS</text>
-    <text x="474.0" y="119.0" text-anchor="end" font-family="Courier New, monospace" font-size="12" fill="#6272a4">17.4%</text>
+    <text x="474.0" y="119.0" text-anchor="end" font-family="Courier New, monospace" font-size="12" fill="#6272a4">17.5%</text>
   </g>
   <g class="legend-row" style="animation-delay:0.7s">
     <circle cx="249.0" cy="141.0" r="5" fill="#777BB4" />
